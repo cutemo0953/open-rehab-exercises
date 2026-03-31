@@ -1,0 +1,11 @@
+{
+  "id": "ex-quad-set",
+  "name": "Contracciones de cuádriceps",
+  "instructions": "Acuéstese boca arriba, contraiga el músculo del muslo presionando la rodilla hacia abajo, mantenga 5 segundos, suelte.",
+  "audioCues": [
+    "Contraiga el muslo",
+    "Presione la rodilla",
+    "Mantenga 5 segundos",
+    "Suelte"
+  ]
+}

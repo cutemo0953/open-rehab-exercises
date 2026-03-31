@@ -1,0 +1,13 @@
+{
+  "id": "ex-bridge-pelvic-floor",
+  "name": "Puente con activación de piso pélvico",
+  "instructions": "Acuéstese con rodillas flexionadas, pies al ancho de caderas. Contraiga primero el piso pélvico, luego levante lentamente las caderas. Mantenga arriba con contracción del piso pélvico y respiración normal. Baje lentamente, luego suelte el piso pélvico.",
+  "audioCues": [
+    "Contraiga piso primero",
+    "Levante caderas",
+    "Mantenga contracción",
+    "Siga respirando",
+    "Baje lento",
+    "Suelte piso pélvico"
+  ]
+}

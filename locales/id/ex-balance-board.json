@@ -1,0 +1,10 @@
+{
+  "id": "ex-balance-board",
+  "name": "Papan keseimbangan / BOSU",
+  "instructions": "Berdiri di papan keseimbangan atau BOSU, jaga keseimbangan 30 detik. Siapkan kursi di dekat untuk keamanan.",
+  "audioCues": [
+    "Naik",
+    "Jaga keseimbangan",
+    "Tahan 30 detik"
+  ]
+}

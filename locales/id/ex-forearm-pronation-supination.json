@@ -1,0 +1,11 @@
+{
+  "id": "ex-forearm-pronation-supination",
+  "name": "Pronasi/supinasi lengan bawah",
+  "instructions": "Tekuk siku 90° di samping badan. Perlahan putar lengan bawah dari telapak menghadap atas ke bawah dan kembali. Tetap dalam rentang tanpa nyeri.",
+  "audioCues": [
+    "Telapak ke atas",
+    "Putar perlahan ke bawah",
+    "Putar kembali",
+    "Tanpa nyeri"
+  ]
+}

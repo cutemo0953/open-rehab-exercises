@@ -1,0 +1,10 @@
+{
+  "id": "ex-toe-raises",
+  "name": "Nhấc mũi chân đứng",
+  "instructions": "Đứng vịn lưng ghế, nhấc mũi chân lên gót giữ trên sàn, giữ 3 giây, hạ xuống.",
+  "audioCues": [
+    "Nhấc mũi chân lên",
+    "Giữ 3 giây",
+    "Hạ xuống"
+  ]
+}

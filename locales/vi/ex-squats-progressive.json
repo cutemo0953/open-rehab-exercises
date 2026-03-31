@@ -1,0 +1,11 @@
+{
+  "id": "ex-squats-progressive",
+  "name": "Squat tăng dần độ sâu",
+  "instructions": "Hai chân rộng bằng vai, từ từ ngồi xuống, tăng dần độ sâu từ 60 đến 90 độ. Gối không vượt quá mũi chân.",
+  "audioCues": [
+    "Từ từ ngồi xuống",
+    "Gối sau mũi chân",
+    "Giữ 3 giây",
+    "Đứng lên"
+  ]
+}

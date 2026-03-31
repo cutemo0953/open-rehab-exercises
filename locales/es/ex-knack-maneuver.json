@@ -1,0 +1,11 @@
+{
+  "id": "ex-knack-maneuver",
+  "name": "Técnica The Knack (precontracción)",
+  "instructions": "Antes de toser, estornudar, levantar peso o reír, contraiga rápidamente el piso pélvico primero. Mantenga la contracción hasta que termine el evento de presión. Esta es la técnica práctica más importante para prevenir la incontinencia de esfuerzo.",
+  "audioCues": [
+    "Contraiga antes de toser",
+    "Mantenga",
+    "Suelte después de toser",
+    "Hágalo siempre"
+  ]
+}

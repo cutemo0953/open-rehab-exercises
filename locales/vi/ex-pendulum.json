@@ -1,0 +1,11 @@
+{
+  "id": "ex-pendulum",
+  "name": "Bài tập con lắc",
+  "instructions": "Đứng, tay lành vịn bàn, cánh tay phẫu thuật buông tự nhiên, dùng trọng tâm cơ thể đung đưa tay trước-sau, trái-phải và vẽ vòng tròn",
+  "audioCues": [
+    "Thả lỏng tay",
+    "Đưa trước-sau",
+    "Đưa trái-phải",
+    "Vẽ vòng tròn"
+  ]
+}

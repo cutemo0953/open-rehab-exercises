@@ -1,0 +1,10 @@
+{
+  "id": "ex-chin-tuck",
+  "name": "Retracción de mentón",
+  "instructions": "Sentado o de pie, mire al frente, retraiga el mentón (haga doble mentón), mantenga 5s, relaje",
+  "audioCues": [
+    "Retraiga mentón",
+    "Mantenga",
+    "Relaje"
+  ]
+}

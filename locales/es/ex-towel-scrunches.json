@@ -1,0 +1,9 @@
+{
+  "id": "ex-towel-scrunches",
+  "name": "Arrugar toalla con dedos del pie",
+  "instructions": "Sentado, coloque una toalla en el piso, use los dedos del pie para arrugarla hacia usted repetidamente",
+  "audioCues": [
+    "Agarre con dedos",
+    "Jale hacia usted"
+  ]
+}

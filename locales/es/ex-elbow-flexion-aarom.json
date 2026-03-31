@@ -1,0 +1,11 @@
+{
+  "id": "ex-elbow-flexion-aarom",
+  "name": "Flexión de codo AAROM (asistida por gravedad)",
+  "instructions": "Siéntese con el antebrazo en la mesa. Use la otra mano para asistir suavemente la flexión del codo hacia el hombro. Manténgase dentro del ROM permitido por el cirujano.",
+  "audioCues": [
+    "Asista con otra mano",
+    "Flexione lento",
+    "No exceda el rango",
+    "Regrese lento"
+  ]
+}

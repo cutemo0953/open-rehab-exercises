@@ -1,0 +1,10 @@
+{
+  "id": "ex-walking-program",
+  "name": "Program jalan kaki (progresif)",
+  "instructions": "Berjalan di permukaan datar, tambah 5 menit setiap minggu. Tujuan: dari 10 menit meningkat ke 30 menit. Perhatikan stabilitas jalan.",
+  "audioCues": [
+    "Kecepatan stabil",
+    "Tumit duluan",
+    "Ayunan tangan alami"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ex-ctr-thumb-opposition",
+  "name": "Đối chiếu ngón cái",
+  "instructions": "Đầu ngón cái chạm lần lượt đầu ngón trỏ → giữa → áp út → út. Giữ mỗi lần chạm 3 giây. Động tác nhẹ nhàng, không bóp mạnh. Kích hoạt cơ ô mô cái do thần kinh giữa chi phối.",
+  "audioCues": [
+    "Chạm ngón trỏ",
+    "Chạm ngón giữa",
+    "Chạm ngón áp út",
+    "Chạm ngón út",
+    "Giữ 3 giây"
+  ]
+}

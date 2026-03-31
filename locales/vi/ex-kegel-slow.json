@@ -1,0 +1,12 @@
+{
+  "id": "ex-kegel-slow",
+  "name": "Bài tập Kegel — Co chậm",
+  "instructions": "Co cơ sàn chậu (như đang nhịn tiểu hoặc nhịn hơi). Không di chuyển bụng, đùi hoặc mông. Giữ co, rồi thả lỏng. Tăng dần thời gian giữ khi tiến bộ.",
+  "audioCues": [
+    "Siết cơ sàn chậu",
+    "Như đang nhịn tiểu",
+    "Tiếp tục thở",
+    "Giữ co",
+    "Từ từ thả lỏng"
+  ]
+}

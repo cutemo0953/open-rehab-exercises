@@ -1,0 +1,10 @@
+{
+  "id": "ex-passive-shoulder-flexion",
+  "name": "Fleksi bahu pasif",
+  "instructions": "Telentang, gunakan tangan sehat untuk memegang pergelangan tangan yang dioperasi, bantu angkat lengan ke atas kepala tanpa nyeri",
+  "audioCues": [
+    "Bantu dengan tangan lain",
+    "Angkat perlahan",
+    "Tanpa nyeri"
+  ]
+}

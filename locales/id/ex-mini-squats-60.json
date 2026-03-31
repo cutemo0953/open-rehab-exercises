@@ -1,0 +1,11 @@
+{
+  "id": "ex-mini-squats-60",
+  "name": "Squat mini (0-60 derajat)",
+  "instructions": "Berdiri kaki selebar bahu, perlahan turun hingga lutut ditekuk ~60 derajat, tahan 3 detik, berdiri. Jangan lebih dari 60 derajat.",
+  "audioCues": [
+    "Turun perlahan",
+    "Tidak lebih 60 derajat",
+    "Tahan 3 detik",
+    "Berdiri"
+  ]
+}

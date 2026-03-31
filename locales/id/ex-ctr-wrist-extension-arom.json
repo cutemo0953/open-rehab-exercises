@@ -1,0 +1,11 @@
+{
+  "id": "ex-ctr-wrist-extension-arom",
+  "name": "ROM aktif ekstensi pergelangan (lembut, tanpa fleksi)",
+  "instructions": "Letakkan lengan bawah di meja, tangan menggantung di tepi. Perlahan luruskan pergelangan ke atas (dorsifleksi), tahan 5 detik, kembali ke netral. JANGAN tekuk pergelangan ke bawah pada fase ini.",
+  "audioCues": [
+    "Pergelangan ke atas",
+    "Tahan 5 detik",
+    "Kembali ke netral",
+    "Jangan tekuk ke bawah"
+  ]
+}

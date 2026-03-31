@@ -1,0 +1,12 @@
+{
+  "id": "ex-ankle-isometric-inversion",
+  "name": "Inversi isometrik pergelangan kaki",
+  "instructions": "Duduk dan tekan sisi dalam kaki ke benda tetap (dinding/kaki meja). Dorong ke dalam tanpa bergerak. Tahan 5 detik. Ini isometrik — tanpa gerakan sendi.",
+  "audioCues": [
+    "Kaki ke dinding",
+    "Dorong ke dalam pelan",
+    "Jangan bergerak",
+    "Tahan 5 detik",
+    "Lepaskan"
+  ]
+}

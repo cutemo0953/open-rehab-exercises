@@ -1,0 +1,11 @@
+{
+  "id": "ex-aa-knee-flexion",
+  "name": "Fleksi lutut aktif terbantu",
+  "instructions": "Duduk di kursi, gunakan kaki sehat untuk mendorong kaki operasi ke belakang, meningkatkan fleksi lutut.",
+  "audioCues": [
+    "Duduk",
+    "Dorong dengan kaki sehat",
+    "Tambah sudut perlahan",
+    "Tegang tapi tidak nyeri"
+  ]
+}

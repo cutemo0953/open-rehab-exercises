@@ -1,0 +1,10 @@
+{
+  "id": "ex-step-ups",
+  "name": "Subir escalón",
+  "instructions": "De pie frente al escalón, la pierna operada sube primero, siga con la otra pierna, luego baje. Fase 2: 10cm, Fase 3: 15-20cm.",
+  "audioCues": [
+    "Pierna operada primero",
+    "Estabilícese",
+    "Baje lento"
+  ]
+}

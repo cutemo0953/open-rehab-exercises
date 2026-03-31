@@ -1,0 +1,11 @@
+{
+  "id": "ex-step-downs",
+  "name": "Turun anak tangga (kontrol kuadrisep)",
+  "instructions": "Berdiri di anak tangga, turun perlahan dengan kontrol kaki operasi, kaki sehat sentuh lantai lalu kembali. Fokus pada kontrol eksentrik kuadrisep.",
+  "audioCues": [
+    "Berdiri stabil",
+    "Turun perlahan",
+    "Kaki sehat sentuh ringan",
+    "Kembali naik"
+  ]
+}

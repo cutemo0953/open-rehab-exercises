@@ -1,0 +1,11 @@
+{
+  "id": "ex-seated-knee-ext",
+  "name": "Extensión de rodilla sentado",
+  "instructions": "Siéntese en la silla, levante lentamente la pierna inferior para extender la rodilla, mantenga 3s, baje.",
+  "audioCues": [
+    "Levante pierna",
+    "Extienda rodilla",
+    "Mantenga 3 segundos",
+    "Baje lento"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "ex-ctr-median-nerve-glide",
+  "name": "Gliding saraf median (6 posisi)",
+  "instructions": "Lakukan 6 posisi secara berurutan: kepal → jari lurus pergelangan netral → jari+pergelangan lurus → tambah ekstensi ibu jari → supinasi lengan bawah → tangan lain tarik lembut ibu jari. Tahan masing-masing 5 detik. Hentikan jika nyeri atau kebas meningkat.",
+  "audioCues": [
+    "Kepalkan tangan",
+    "Luruskan jari",
+    "Luruskan pergelangan",
+    "Luruskan ibu jari",
+    "Supinasi",
+    "Tarik lembut ibu jari",
+    "Tahan 5 detik"
+  ]
+}

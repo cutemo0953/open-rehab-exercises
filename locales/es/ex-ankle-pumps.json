@@ -1,0 +1,10 @@
+{
+  "id": "ex-ankle-pumps",
+  "name": "Bombeo de tobillo",
+  "instructions": "Acuéstese, flexione repetidamente el pie hacia arriba (dorsiflexión) y hacia abajo (flexión plantar) para promover la circulación.",
+  "audioCues": [
+    "Pie hacia arriba",
+    "Apunte abajo",
+    "Continúe"
+  ]
+}

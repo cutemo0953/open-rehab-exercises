@@ -1,0 +1,10 @@
+{
+  "id": "ex-log-roll",
+  "name": "Berguling seperti batang kayu",
+  "instructions": "Telentang, tekuk lutut, silangkan tangan atau letakkan di samping, gulingkan bahu dan pinggul bersamaan ke satu sisi (jaga tulang belakang segaris), hindari memutar tulang belakang",
+  "audioCues": [
+    "Tekuk lutut",
+    "Guling satu kesatuan",
+    "Jangan memutar"
+  ]
+}

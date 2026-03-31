@@ -1,0 +1,11 @@
+{
+  "id": "ex-slr-flexion",
+  "name": "Elevación de pierna recta — Flexión",
+  "instructions": "Acuéstese, contraiga el muslo, mantenga la rodilla recta, levante la pierna ~30cm de la cama, mantenga 3 segundos, baje.",
+  "audioCues": [
+    "Rodilla recta",
+    "Levante la pierna",
+    "Mantenga 3 segundos",
+    "Baje lento"
+  ]
+}

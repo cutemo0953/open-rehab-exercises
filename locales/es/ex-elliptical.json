@@ -1,0 +1,10 @@
+{
+  "id": "ex-elliptical",
+  "name": "Elíptica",
+  "instructions": "Resistencia baja en la elíptica, mantenga ritmo constante. Menor impacto que la caminadora.",
+  "audioCues": [
+    "Ritmo constante",
+    "Resistencia baja",
+    "Pedalee suave"
+  ]
+}

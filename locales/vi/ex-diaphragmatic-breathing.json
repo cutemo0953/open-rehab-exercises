@@ -1,0 +1,11 @@
+{
+  "id": "ex-diaphragmatic-breathing",
+  "name": "Thở bụng",
+  "instructions": "Nằm ngửa hoặc ngồi, một tay đặt trên ngực, một tay đặt trên bụng, hít vào bằng mũi cho bụng phồng lên, thở ra chậm bằng miệng cho bụng xẹp xuống",
+  "audioCues": [
+    "Hít vào bằng mũi",
+    "Phồng bụng lên",
+    "Thở ra bằng miệng",
+    "Bụng xẹp xuống"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "ex-stair-climbing",
+  "name": "Naik tangga (bergantian)",
+  "instructions": "Naik: kaki sehat duluan. Turun: kaki operasi duluan. Tujuan: pola bergantian (satu langkah satu anak tangga).",
+  "audioCues": [
+    "Kaki sehat naik duluan",
+    "Kaki operasi turun duluan",
+    "Satu per satu"
+  ]
+}

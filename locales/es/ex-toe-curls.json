@@ -1,0 +1,10 @@
+{
+  "id": "ex-toe-curls",
+  "name": "Flexión de dedos del pie",
+  "instructions": "Siéntese con el pie plano en el piso. Flexione los dedos del pie para agarrar el piso como si recogiera una toalla. Mantenga 3 segundos, suelte.",
+  "audioCues": [
+    "Agarre con los dedos",
+    "Mantenga 3 segundos",
+    "Suelte"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "ex-seated-knee-ext",
+  "name": "Duỗi gối ngồi",
+  "instructions": "Ngồi trên ghế, từ từ nâng cẳng chân duỗi thẳng gối, giữ 3 giây, hạ xuống.",
+  "audioCues": [
+    "Nâng cẳng chân",
+    "Duỗi thẳng gối",
+    "Giữ 3 giây",
+    "Từ từ hạ xuống"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "ex-single-leg-balance",
+  "name": "Equilibrio en una pierna",
+  "instructions": "Sujete la silla, levante lentamente el pie sano, equilibrio sobre la pierna operada por 30s. Reduzca el apoyo gradualmente.",
+  "audioCues": [
+    "Sujete la silla",
+    "Levante pie sano",
+    "Mantenga equilibrio",
+    "Mantenga 30 segundos"
+  ]
+}

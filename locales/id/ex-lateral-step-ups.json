@@ -1,0 +1,10 @@
+{
+  "id": "ex-lateral-step-ups",
+  "name": "Naik anak tangga lateral",
+  "instructions": "Berdiri di samping anak tangga, kaki operasi melangkah ke samping naik, berdiri stabil, turun. Melatih stabilitas lateral.",
+  "audioCues": [
+    "Naik ke samping",
+    "Berdiri stabil",
+    "Turun"
+  ]
+}

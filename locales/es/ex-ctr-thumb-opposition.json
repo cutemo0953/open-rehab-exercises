@@ -1,0 +1,12 @@
+{
+  "id": "ex-ctr-thumb-opposition",
+  "name": "Oposición del pulgar",
+  "instructions": "Toque la punta del pulgar con cada dedo en orden: índice → medio → anular → meñique. Mantenga cada toque 3 segundos. Movimiento suave, sin pellizcar fuerte. Activa los músculos tenares inervados por el nervio mediano.",
+  "audioCues": [
+    "Toque el índice",
+    "Toque el medio",
+    "Toque el anular",
+    "Toque el meñique",
+    "Mantenga 3 segundos"
+  ]
+}

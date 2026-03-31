@@ -1,0 +1,10 @@
+{
+  "id": "ex-balance-board",
+  "name": "平衡板訓練",
+  "instructions": "站在平衡板或BOSU球上，維持平衡30秒。旁邊放椅子以策安全。",
+  "audioCues": [
+    "站上去",
+    "保持平衡",
+    "維持三十秒"
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/open-rehab-exercises/schema/exercise.schema.json",
+  "title": "Exercise Definition",
+  "description": "Core metadata for a rehabilitation exercise (language-independent).",
+  "type": "object",
+  "required": ["id", "version", "category", "bodyRegion", "tags", "defaultSets", "defaultReps"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^ex-[a-z0-9-]+$",
+      "description": "Unique exercise identifier, e.g. 'ex-quad-set'."
+    },
+    "version": {
+      "type": "string",
+      "description": "Semantic version of this exercise definition."
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "strengthening",
+        "rom",
+        "balance",
+        "functional",
+        "aerobic",
+        "flexibility",
+        "circulation",
+        "mobility",
+        "proprioception",
+        "isometric",
+        "coordination"
+      ],
+      "description": "Exercise category."
+    },
+    "bodyRegion": {
+      "type": "string",
+      "enum": [
+        "knee",
+        "hip",
+        "shoulder",
+        "ankle",
+        "foot",
+        "wrist",
+        "hand",
+        "elbow",
+        "cervical",
+        "trunk",
+        "lumbar",
+        "pelvic-floor"
+      ],
+      "description": "Primary body region targeted."
+    },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Searchable tags: position, phase, equipment hints."
+    },
+    "equipment": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Required equipment (omit if none needed)."
+    },
+    "defaultSets": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Default number of sets."
+    },
+    "defaultReps": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Default number of repetitions per set."
+    },
+    "defaultHoldSec": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Default hold time in seconds (0 or omitted = no hold)."
+    },
+    "contraindications": {
+      "type": "object",
+      "properties": {
+        "phases": {
+          "type": "array",
+          "items": { "type": "integer" },
+          "description": "Rehab phases in which this exercise should NOT be assigned."
+        },
+        "conditions": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Medical conditions that contraindicate this exercise."
+        }
+      },
+      "description": "Contraindication rules (optional)."
+    }
+  },
+  "additionalProperties": false
+}

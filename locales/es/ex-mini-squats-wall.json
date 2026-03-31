@@ -1,0 +1,11 @@
+{
+  "id": "ex-mini-squats-wall",
+  "name": "Sentadillas mini (pared)",
+  "instructions": "De pie con la espalda contra la pared, pies al ancho de hombros, baje lentamente ~30 grados, mantenga 3s, levántese.",
+  "audioCues": [
+    "Espalda a la pared",
+    "Baje lentamente",
+    "Mantenga 3 segundos",
+    "Levántese"
+  ]
+}

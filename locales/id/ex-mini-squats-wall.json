@@ -1,0 +1,11 @@
+{
+  "id": "ex-mini-squats-wall",
+  "name": "Squat mini (dinding)",
+  "instructions": "Berdiri dengan punggung menempel dinding, kaki selebar bahu, perlahan turun ~30 derajat, tahan 3 detik, berdiri.",
+  "audioCues": [
+    "Punggung ke dinding",
+    "Turun perlahan",
+    "Tahan 3 detik",
+    "Berdiri"
+  ]
+}

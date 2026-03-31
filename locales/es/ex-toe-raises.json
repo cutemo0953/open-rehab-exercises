@@ -1,0 +1,10 @@
+{
+  "id": "ex-toe-raises",
+  "name": "Elevación de dedos de pie",
+  "instructions": "De pie sujetando la silla, levante los dedos de los pies con los talones en el piso, mantenga 3s, baje.",
+  "audioCues": [
+    "Levante los dedos",
+    "Mantenga 3 segundos",
+    "Baje"
+  ]
+}

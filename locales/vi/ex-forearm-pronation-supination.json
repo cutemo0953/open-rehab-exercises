@@ -1,0 +1,11 @@
+{
+  "id": "ex-forearm-pronation-supination",
+  "name": "Sấp/ngửa cẳng tay",
+  "instructions": "Gập khuỷu tay 90° sát hông. Từ từ xoay cẳng tay từ ngửa sang sấp rồi ngược lại. Giữ trong phạm vi không đau.",
+  "audioCues": [
+    "Ngửa lòng bàn tay",
+    "Từ từ xoay sấp",
+    "Xoay lại",
+    "Không được đau"
+  ]
+}

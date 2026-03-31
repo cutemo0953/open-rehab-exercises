@@ -1,0 +1,13 @@
+{
+  "id": "ex-ctr-finger-tendon-glide",
+  "name": "Gliding tendon jari (5 posisi)",
+  "instructions": "Lakukan 5 posisi tangan secara berurutan: lurus → kait → kepal penuh → meja → kepal lurus. Tahan masing-masing 5 detik, transisi perlahan. Membantu tendon meluncur melalui terowongan karpal untuk mencegah perlengketan.",
+  "audioCues": [
+    "Jari lurus",
+    "Kepal kait",
+    "Kepal penuh",
+    "Posisi meja",
+    "Kepal lurus",
+    "Tahan 5 detik"
+  ]
+}

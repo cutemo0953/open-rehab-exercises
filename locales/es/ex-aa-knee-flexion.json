@@ -1,0 +1,11 @@
+{
+  "id": "ex-aa-knee-flexion",
+  "name": "Flexión de rodilla activa asistida",
+  "instructions": "Siéntese en la silla, use el pie sano para empujar el pie operado hacia atrás, aumentando la flexión de rodilla.",
+  "audioCues": [
+    "Siéntese",
+    "Empuje con pie sano",
+    "Aumente ángulo lento",
+    "Tenso pero sin dolor"
+  ]
+}

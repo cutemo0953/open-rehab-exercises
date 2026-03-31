@@ -1,0 +1,10 @@
+{
+  "id": "ex-calf-raises",
+  "name": "Angkat tumit",
+  "instructions": "Berdiri berpegangan pada kursi, angkat tubuh dengan berjinjit, tahan 3 detik, turunkan.",
+  "audioCues": [
+    "Berjinjit",
+    "Tahan 3 detik",
+    "Turunkan perlahan"
+  ]
+}

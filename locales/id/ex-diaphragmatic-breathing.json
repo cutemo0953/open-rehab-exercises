@@ -1,0 +1,11 @@
+{
+  "id": "ex-diaphragmatic-breathing",
+  "name": "Pernapasan diafragma",
+  "instructions": "Telentang atau duduk, satu tangan di dada dan satu di perut, tarik napas lewat hidung mengembangkan perut, embuskan perlahan lewat mulut",
+  "audioCues": [
+    "Hirup lewat hidung",
+    "Kembungkan perut",
+    "Embuskan lewat mulut",
+    "Perut turun"
+  ]
+}

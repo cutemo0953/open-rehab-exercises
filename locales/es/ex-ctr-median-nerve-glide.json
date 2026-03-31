@@ -1,0 +1,14 @@
+{
+  "id": "ex-ctr-median-nerve-glide",
+  "name": "Deslizamiento del nervio mediano (6 posiciones)",
+  "instructions": "Realice 6 posiciones: puño → dedos extendidos muñeca neutra → dedos+muñeca extendidos → agregar extensión del pulgar → supinación del antebrazo → estiramiento suave del pulgar con la otra mano. Mantenga cada una 5s. Detenga si aumenta dolor o adormecimiento.",
+  "audioCues": [
+    "Haga puño",
+    "Extienda dedos",
+    "Extienda muñeca",
+    "Extienda pulgar",
+    "Supine",
+    "Estire pulgar suave",
+    "Mantenga 5 segundos"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "ex-pendulum",
+  "name": "Latihan pendulum",
+  "instructions": "Berdiri, tangan sehat bertumpu di meja, biarkan lengan yang dioperasi menggantung dan berayun maju-mundur, kiri-kanan, serta melingkar menggunakan momentum tubuh",
+  "audioCues": [
+    "Rilekskan lengan",
+    "Ayun maju-mundur",
+    "Ayun kiri-kanan",
+    "Melingkar"
+  ]
+}

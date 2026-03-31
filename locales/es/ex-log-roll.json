@@ -1,0 +1,10 @@
+{
+  "id": "ex-log-roll",
+  "name": "Rodamiento en bloque",
+  "instructions": "Boca arriba, flexione rodillas, cruce brazos o manténgalos a los lados, gire hombros y cadera juntos hacia un lado manteniendo la columna alineada, evite torsión",
+  "audioCues": [
+    "Flexione rodillas",
+    "Gire en bloque",
+    "Sin torsión"
+  ]
+}

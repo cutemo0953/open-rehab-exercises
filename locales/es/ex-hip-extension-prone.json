@@ -1,0 +1,10 @@
+{
+  "id": "ex-hip-extension-prone",
+  "name": "Extensión de cadera — Prono",
+  "instructions": "Acuéstese boca abajo, mantenga la rodilla recta, apriete el glúteo para levantar la pierna ~15 grados, mantenga y baje lentamente",
+  "audioCues": [
+    "Apriete glúteo",
+    "Levante",
+    "Baje"
+  ]
+}

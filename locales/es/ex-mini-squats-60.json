@@ -1,0 +1,11 @@
+{
+  "id": "ex-mini-squats-60",
+  "name": "Sentadillas mini (0-60 grados)",
+  "instructions": "De pie con pies al ancho de hombros, baje lentamente a ~60 grados de flexión de rodilla, mantenga 3s, levántese. No supere 60 grados.",
+  "audioCues": [
+    "Baje lentamente",
+    "No más de 60 grados",
+    "Mantenga 3 segundos",
+    "Levántese"
+  ]
+}

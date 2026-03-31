@@ -1,0 +1,11 @@
+{
+  "id": "ex-wall-slides",
+  "name": "Geser di dinding",
+  "instructions": "Berdiri menghadap dinding, kaki di dinding, perlahan tekuk lutut biarkan kaki meluncur ke bawah.",
+  "audioCues": [
+    "Kaki di dinding",
+    "Tekuk lutut perlahan",
+    "Sampai maksimal",
+    "Luruskan"
+  ]
+}

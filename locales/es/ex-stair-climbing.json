@@ -1,0 +1,10 @@
+{
+  "id": "ex-stair-climbing",
+  "name": "Subir escaleras (alternando)",
+  "instructions": "Al subir: pierna sana primero. Al bajar: pierna operada primero. Meta: patrón recíproco (paso a paso).",
+  "audioCues": [
+    "Pierna sana sube",
+    "Pierna operada baja",
+    "Paso a paso"
+  ]
+}

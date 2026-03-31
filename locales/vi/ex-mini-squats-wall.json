@@ -1,0 +1,11 @@
+{
+  "id": "ex-mini-squats-wall",
+  "name": "Squat mini (tựa tường)",
+  "instructions": "Đứng tựa lưng vào tường, hai chân rộng bằng vai, từ từ gập gối ngồi xuống khoảng 30 độ, giữ 3 giây, đứng lên.",
+  "audioCues": [
+    "Tựa lưng vào tường",
+    "Từ từ ngồi xuống",
+    "Giữ 3 giây",
+    "Đứng lên"
+  ]
+}

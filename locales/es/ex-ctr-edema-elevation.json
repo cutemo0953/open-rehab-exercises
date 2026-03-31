@@ -1,0 +1,11 @@
+{
+  "id": "ex-ctr-edema-elevation",
+  "name": "Elevación de mano + bombeo con puño",
+  "instructions": "Eleve la mano por encima del corazón (apóyela en una almohada), haga puño suave y abra repetidamente para bombear el retorno venoso y reducir la hinchazón. Continúe 1-2 minutos por serie.",
+  "audioCues": [
+    "Mano arriba",
+    "Puño suave",
+    "Abra",
+    "Continúe"
+  ]
+}

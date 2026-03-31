@@ -1,0 +1,12 @@
+{
+  "id": "ex-isometric-elbow-flexion",
+  "name": "Co đẳng trường khuỷu (nhẹ)",
+  "instructions": "Gập khuỷu 90°, tay kia đặt lên cẳng tay. Nhẹ nhàng đẩy lên (khoảng 30% lực) nhưng không thực sự di chuyển. Giữ 5 giây, thả lỏng.",
+  "audioCues": [
+    "Nhẹ nhàng đẩy lên",
+    "Không di chuyển",
+    "Khoảng 30% lực",
+    "Giữ 5 giây",
+    "Thả lỏng"
+  ]
+}

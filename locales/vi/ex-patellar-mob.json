@@ -1,0 +1,10 @@
+{
+  "id": "ex-patellar-mob",
+  "name": "Vận động xương bánh chè",
+  "instructions": "Ngồi gối duỗi thẳng thả lỏng, dùng ngón tay nhẹ nhàng đẩy xương bánh chè lên/xuống/trái/phải, mỗi hướng 10 lần.",
+  "audioCues": [
+    "Thả lỏng gối",
+    "Đẩy nhẹ bánh chè",
+    "Mỗi hướng 10 lần"
+  ]
+}

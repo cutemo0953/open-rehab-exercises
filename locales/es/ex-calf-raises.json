@@ -1,0 +1,10 @@
+{
+  "id": "ex-calf-raises",
+  "name": "Elevación de talones",
+  "instructions": "De pie sujetando la silla, elévese sobre las puntas de los pies, mantenga 3s, baje.",
+  "audioCues": [
+    "Suba de puntas",
+    "Mantenga 3 segundos",
+    "Baje lento"
+  ]
+}

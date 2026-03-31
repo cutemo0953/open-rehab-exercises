@@ -1,0 +1,11 @@
+{
+  "id": "ex-squats-progressive",
+  "name": "Squat (kedalaman progresif)",
+  "instructions": "Kaki selebar bahu, turun perlahan, tingkatkan kedalaman dari 60 hingga 90 derajat. Lutut tidak melewati jari kaki.",
+  "audioCues": [
+    "Turun perlahan",
+    "Lutut di belakang jari",
+    "Tahan 3 detik",
+    "Berdiri"
+  ]
+}

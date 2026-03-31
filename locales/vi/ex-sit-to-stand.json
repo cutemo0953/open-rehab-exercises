@@ -1,0 +1,10 @@
+{
+  "id": "ex-sit-to-stand",
+  "name": "Ngồi lên đứng (không dùng tay)",
+  "instructions": "Ngồi trên ghế, khoanh tay trước ngực, chỉ dùng lực chân đứng lên rồi ngồi xuống.",
+  "audioCues": [
+    "Tay để trước ngực",
+    "Dùng lực chân đứng lên",
+    "Từ từ ngồi xuống"
+  ]
+}

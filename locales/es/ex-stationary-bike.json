@@ -1,0 +1,10 @@
+{
+  "id": "ex-stationary-bike",
+  "name": "Bicicleta estática",
+  "instructions": "Ajuste el asiento alto, resistencia baja, se necesita ROM >100° para una rotación completa.",
+  "audioCues": [
+    "Ajuste el asiento",
+    "Pedalee suave",
+    "Ritmo constante"
+  ]
+}

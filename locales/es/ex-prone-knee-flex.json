@@ -1,0 +1,11 @@
+{
+  "id": "ex-prone-knee-flex",
+  "name": "Flexión de rodilla prono (gravedad)",
+  "instructions": "Acuéstese boca abajo, deje que la pierna operada cuelgue del borde de la cama, la gravedad asiste la flexión de rodilla.",
+  "audioCues": [
+    "Boca abajo",
+    "Relaje la pierna",
+    "Deje que la gravedad ayude",
+    "Aumente ángulo lento"
+  ]
+}

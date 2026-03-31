@@ -1,0 +1,11 @@
+{
+  "id": "ex-hamstring-curls",
+  "name": "Curl de isquiotibiales de pie",
+  "instructions": "De pie sujetando la silla, doble el talón hacia el glúteo, mantenga 3s, baje.",
+  "audioCues": [
+    "Sujete la silla",
+    "Doble el talón",
+    "Mantenga 3 segundos",
+    "Baje"
+  ]
+}

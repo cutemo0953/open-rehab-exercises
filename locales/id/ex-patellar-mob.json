@@ -1,0 +1,10 @@
+{
+  "id": "ex-patellar-mob",
+  "name": "Mobilisasi patela",
+  "instructions": "Duduk dengan lutut lurus dan rileks, dorong tempurung lutut perlahan ke atas/bawah/kiri/kanan, masing-masing 10 kali.",
+  "audioCues": [
+    "Rilekskan lutut",
+    "Dorong tempurung lutut",
+    "10 kali tiap arah"
+  ]
+}

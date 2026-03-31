@@ -1,0 +1,11 @@
+{
+  "id": "ex-single-leg-squat",
+  "name": "Sentadilla a una pierna (parcial)",
+  "instructions": "De pie sobre la pierna operada, levante el pie sano, baje lentamente ~30-45 grados y levántese. Sujete la silla si es necesario.",
+  "audioCues": [
+    "Una pierna",
+    "Baje lento",
+    "No tan profundo",
+    "Levántese"
+  ]
+}

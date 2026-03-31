@@ -1,0 +1,9 @@
+{
+  "id": "ex-towel-scrunches",
+  "name": "Bài tập vò khăn",
+  "instructions": "Ngồi, trải khăn trên sàn, dùng ngón chân vò khăn kéo về phía mình, lặp lại nhiều lần",
+  "audioCues": [
+    "Bấm ngón chân",
+    "Kéo về phía mình"
+  ]
+}

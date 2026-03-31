@@ -1,0 +1,11 @@
+{
+  "id": "ex-single-leg-squat",
+  "name": "Squat satu kaki (parsial)",
+  "instructions": "Berdiri di kaki operasi, angkat kaki sehat, perlahan turun ~30-45 derajat lalu berdiri. Pegang kursi jika perlu.",
+  "audioCues": [
+    "Satu kaki",
+    "Turun perlahan",
+    "Tidak terlalu dalam",
+    "Berdiri"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "ex-towel-scrunches",
+  "name": "毛巾抓握運動",
+  "instructions": "坐姿，將毛巾鋪在地板上，用腳趾反覆抓毛巾向自己方向拉",
+  "audioCues": [
+    "腳趾抓緊",
+    "拉向自己"
+  ]
+}

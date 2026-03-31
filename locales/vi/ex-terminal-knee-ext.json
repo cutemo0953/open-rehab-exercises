@@ -1,0 +1,11 @@
+{
+  "id": "ex-terminal-knee-ext",
+  "name": "Duỗi gối cuối tầm",
+  "instructions": "Nằm ngửa, đặt cuộn khăn dưới gối, siết cơ tứ đầu đùi duỗi thẳng gối ép vào khăn, giữ 5 giây, thả lỏng",
+  "audioCues": [
+    "Siết đùi trước",
+    "Ép thẳng gối",
+    "Giữ",
+    "Thả lỏng"
+  ]
+}

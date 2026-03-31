@@ -1,0 +1,10 @@
+{
+  "id": "ex-toe-curls",
+  "name": "Cuộn ngón chân",
+  "instructions": "Ngồi, bàn chân đặt phẳng trên sàn. Cuộn ngón chân bấm sàn như nhặt khăn. Giữ 3 giây, thả ra.",
+  "audioCues": [
+    "Bấm ngón chân xuống",
+    "Giữ 3 giây",
+    "Thả ra"
+  ]
+}

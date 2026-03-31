@@ -1,0 +1,11 @@
+{
+  "id": "ex-quad-set",
+  "name": "Tập cơ tứ đầu đùi",
+  "instructions": "Nằm ngửa, duỗi thẳng gối, siết cơ đùi ép đầu gối xuống, giữ 5 giây, thả lỏng.",
+  "audioCues": [
+    "Siết cơ đùi",
+    "Ép gối xuống",
+    "Giữ 5 giây",
+    "Thả lỏng"
+  ]
+}

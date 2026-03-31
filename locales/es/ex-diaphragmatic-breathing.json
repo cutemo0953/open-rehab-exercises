@@ -1,0 +1,11 @@
+{
+  "id": "ex-diaphragmatic-breathing",
+  "name": "Respiración diafragmática",
+  "instructions": "Boca arriba o sentado, una mano en el pecho y otra en el abdomen, inhale por la nariz expandiendo el abdomen, exhale lentamente por la boca",
+  "audioCues": [
+    "Inhale por nariz",
+    "Expanda abdomen",
+    "Exhale por boca",
+    "Abdomen baja"
+  ]
+}

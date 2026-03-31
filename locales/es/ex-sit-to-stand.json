@@ -1,0 +1,10 @@
+{
+  "id": "ex-sit-to-stand",
+  "name": "Sentarse-pararse (sin manos)",
+  "instructions": "Siéntese en la silla, brazos cruzados en el pecho, levántese usando solo fuerza de piernas, luego siéntese.",
+  "audioCues": [
+    "Brazos en el pecho",
+    "Párense con las piernas",
+    "Siéntese lento"
+  ]
+}

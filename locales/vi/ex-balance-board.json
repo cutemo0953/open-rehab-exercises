@@ -1,0 +1,10 @@
+{
+  "id": "ex-balance-board",
+  "name": "Bảng thăng bằng / BOSU",
+  "instructions": "Đứng trên bảng thăng bằng hoặc BOSU, giữ thăng bằng 30 giây. Để ghế gần bên để an toàn.",
+  "audioCues": [
+    "Bước lên",
+    "Giữ thăng bằng",
+    "Giữ 30 giây"
+  ]
+}

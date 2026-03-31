@@ -1,0 +1,11 @@
+{
+  "id": "ex-hamstring-stretch",
+  "name": "Estiramiento de isquiotibiales sentado",
+  "instructions": "Siéntese al borde de la silla, extienda una pierna con el talón en el piso, inclínese hacia adelante para sentir el estiramiento del isquiotibial, mantenga 30s.",
+  "audioCues": [
+    "Extienda la pierna",
+    "Inclínese adelante",
+    "Sienta el estiramiento",
+    "Mantenga 30 segundos"
+  ]
+}

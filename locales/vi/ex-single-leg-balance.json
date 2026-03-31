@@ -1,0 +1,11 @@
+{
+  "id": "ex-single-leg-balance",
+  "name": "Thăng bằng một chân",
+  "instructions": "Vịn ghế, từ từ nhấc chân lành lên, đứng thăng bằng bằng chân phẫu thuật 30 giây. Giảm dần hỗ trợ.",
+  "audioCues": [
+    "Vịn ghế",
+    "Nhấc chân lành",
+    "Giữ thăng bằng",
+    "Giữ 30 giây"
+  ]
+}

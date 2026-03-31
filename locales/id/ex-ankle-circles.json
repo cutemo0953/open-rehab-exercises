@@ -1,0 +1,9 @@
+{
+  "id": "ex-ankle-circles",
+  "name": "Lingkaran pergelangan kaki",
+  "instructions": "Duduk atau telentang, angkat kaki yang dioperasi, putar pergelangan kaki perlahan searah jarum jam 10 kali, lalu berlawanan 10 kali",
+  "audioCues": [
+    "Putar searah jarum jam",
+    "Putar berlawanan"
+  ]
+}

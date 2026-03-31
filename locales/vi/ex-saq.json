@@ -1,0 +1,12 @@
+{
+  "id": "ex-saq",
+  "name": "Tập cơ tứ đầu cung ngắn (SAQ)",
+  "instructions": "Nằm ngửa, đặt cuộn khăn dưới gối, nâng cẳng chân duỗi thẳng gối, giữ 3 giây, hạ xuống.",
+  "audioCues": [
+    "Đặt khăn dưới gối",
+    "Nâng cẳng chân",
+    "Duỗi thẳng gối",
+    "Giữ 3 giây",
+    "Hạ xuống"
+  ]
+}

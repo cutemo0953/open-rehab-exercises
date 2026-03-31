@@ -1,0 +1,10 @@
+{
+  "id": "ex-toe-raises",
+  "name": "Angkat jari kaki berdiri",
+  "instructions": "Berdiri berpegangan pada kursi, angkat jari kaki dengan tumit tetap di lantai, tahan 3 detik, turunkan.",
+  "audioCues": [
+    "Angkat jari kaki",
+    "Tahan 3 detik",
+    "Turunkan"
+  ]
+}

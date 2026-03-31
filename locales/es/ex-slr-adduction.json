@@ -1,0 +1,11 @@
+{
+  "id": "ex-slr-adduction",
+  "name": "Elevación recta — Aducción",
+  "instructions": "Acostado de lado, pierna superior sobre almohada, levante la pierna inferior con rodilla recta, mantenga 3s, baje.",
+  "audioCues": [
+    "Pierna arriba en almohada",
+    "Levante pierna inferior",
+    "Mantenga 3 segundos",
+    "Baje"
+  ]
+}

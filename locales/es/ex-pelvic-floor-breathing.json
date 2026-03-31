@@ -1,0 +1,12 @@
+{
+  "id": "ex-pelvic-floor-breathing",
+  "name": "Respiración coordinada con piso pélvico",
+  "instructions": "Acuéstese o siéntese. Inhale y relaje el piso pélvico, sienta cómo se expande suavemente hacia abajo. Exhale y contraiga suavemente el piso pélvico. Esta coordinación respiración-piso es la base del entrenamiento correcto.",
+  "audioCues": [
+    "Inhale, relaje piso",
+    "Exhale, contraiga suave",
+    "Sienta el movimiento",
+    "No se esfuerce",
+    "Respire natural"
+  ]
+}

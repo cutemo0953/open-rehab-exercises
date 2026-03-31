@@ -1,0 +1,12 @@
+{
+  "id": "ex-ankle-isometric-eversion",
+  "name": "Eversi isometrik pergelangan kaki",
+  "instructions": "Duduk dan tekan sisi luar kaki ke benda tetap. Dorong ke luar tanpa bergerak. Tahan 5 detik.",
+  "audioCues": [
+    "Kaki ke benda tetap",
+    "Dorong ke luar pelan",
+    "Jangan bergerak",
+    "Tahan 5 detik",
+    "Lepaskan"
+  ]
+}

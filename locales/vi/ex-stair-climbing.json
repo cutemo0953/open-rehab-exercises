@@ -1,0 +1,10 @@
+{
+  "id": "ex-stair-climbing",
+  "name": "Leo cầu thang (luân phiên)",
+  "instructions": "Lên cầu thang: chân lành lên trước. Xuống: chân phẫu thuật xuống trước. Mục tiêu: bước luân phiên (mỗi bước một bậc).",
+  "audioCues": [
+    "Chân lành lên trước",
+    "Chân mổ xuống trước",
+    "Mỗi bước một bậc"
+  ]
+}

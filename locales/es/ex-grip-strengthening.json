@@ -1,0 +1,10 @@
+{
+  "id": "ex-grip-strengthening",
+  "name": "Fortalecimiento de agarre",
+  "instructions": "Apriete una pelota suave o toalla con fuerza, mantenga 5s, suelte, repita",
+  "audioCues": [
+    "Apriete",
+    "Mantenga",
+    "Suelte"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "ex-step-ups",
+  "name": "Naik anak tangga",
+  "instructions": "Berdiri di depan anak tangga, kaki operasi naik duluan, ikuti dengan kaki lain, lalu turun. Fase 2: 10cm, Fase 3: 15-20cm.",
+  "audioCues": [
+    "Kaki operasi duluan",
+    "Berdiri stabil",
+    "Turun perlahan"
+  ]
+}

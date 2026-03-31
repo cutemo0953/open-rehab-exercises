@@ -1,0 +1,10 @@
+{
+  "id": "ex-sit-to-stand",
+  "name": "Duduk-berdiri (tanpa tangan)",
+  "instructions": "Duduk di kursi, tangan menyilang di dada, berdiri hanya dengan kekuatan kaki, lalu duduk kembali.",
+  "audioCues": [
+    "Tangan di dada",
+    "Berdiri dengan kaki",
+    "Duduk perlahan"
+  ]
+}

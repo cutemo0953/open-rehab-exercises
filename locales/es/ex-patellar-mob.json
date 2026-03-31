@@ -1,0 +1,10 @@
+{
+  "id": "ex-patellar-mob",
+  "name": "Movilización patelar",
+  "instructions": "Siéntese con la rodilla relajada y recta, empuje suavemente la rótula arriba/abajo/izquierda/derecha, 10 veces cada dirección.",
+  "audioCues": [
+    "Relaje la rodilla",
+    "Empuje la rótula",
+    "10 veces por dirección"
+  ]
+}

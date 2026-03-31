@@ -1,0 +1,11 @@
+{
+  "id": "ex-ctr-wrist-extension-arom",
+  "name": "Duỗi cổ tay chủ động (nhẹ, cấm gập)",
+  "instructions": "Đặt cẳng tay trên bàn, bàn tay thò ra ngoài. Nhẹ nhàng duỗi cổ tay lên (gập mu), giữ 5 giây, trở về trung tính. KHÔNG gập cổ tay xuống trong giai đoạn này.",
+  "audioCues": [
+    "Cổ tay lên",
+    "Giữ 5 giây",
+    "Về trung tính",
+    "Không gập xuống"
+  ]
+}

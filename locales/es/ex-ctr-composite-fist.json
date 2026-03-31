@@ -1,0 +1,11 @@
+{
+  "id": "ex-ctr-composite-fist",
+  "name": "Puño suave (~30% de esfuerzo)",
+  "instructions": "Cierre lentamente todos los dedos en un puño con ~30% de esfuerzo. Mantenga 5 segundos, abra lentamente. NO apriete fuerte — el objetivo es el deslizamiento del tendón, no la fuerza de agarre.",
+  "audioCues": [
+    "Cierre lento",
+    "Solo 30% fuerza",
+    "Mantenga 5 segundos",
+    "Abra lento"
+  ]
+}

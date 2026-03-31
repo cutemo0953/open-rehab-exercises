@@ -1,0 +1,12 @@
+{
+  "id": "ex-ankle-isometric-eversion",
+  "name": "Eversión isométrica de tobillo",
+  "instructions": "Siéntese y presione el lado externo del pie contra un objeto fijo. Empuje hacia afuera sin moverse. Mantenga 5 segundos.",
+  "audioCues": [
+    "Pie contra el objeto",
+    "Empuje afuera suave",
+    "No mueva",
+    "Mantenga 5 segundos",
+    "Suelte"
+  ]
+}

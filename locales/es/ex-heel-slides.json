@@ -1,0 +1,11 @@
+{
+  "id": "ex-heel-slides",
+  "name": "Deslizamiento de talón",
+  "instructions": "Acuéstese, deslice el talón por la cama, flexione lentamente la rodilla al máximo, luego extienda.",
+  "audioCues": [
+    "Deslice el talón",
+    "Flexione la rodilla",
+    "Al máximo",
+    "Extienda lento"
+  ]
+}

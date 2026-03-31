@@ -1,0 +1,10 @@
+{
+  "id": "ex-step-ups",
+  "name": "Bước lên bậc",
+  "instructions": "Đứng trước bậc, chân phẫu thuật bước lên trước, chân kia theo sau đứng vững, rồi bước xuống. Giai đoạn 2: bậc 10cm, giai đoạn 3: bậc 15-20cm.",
+  "audioCues": [
+    "Chân phẫu thuật lên trước",
+    "Đứng vững",
+    "Từ từ bước xuống"
+  ]
+}

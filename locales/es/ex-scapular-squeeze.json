@@ -1,0 +1,10 @@
+{
+  "id": "ex-scapular-squeeze",
+  "name": "Retracción escapular",
+  "instructions": "Sentado o de pie, relaje los brazos, junte las escápulas, mantenga 5s, suelte",
+  "audioCues": [
+    "Junte escápulas",
+    "Mantenga",
+    "Suelte"
+  ]
+}

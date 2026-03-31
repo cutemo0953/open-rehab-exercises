@@ -1,0 +1,11 @@
+{
+  "id": "ex-elbow-flexion-aarom",
+  "name": "Gập khuỷu có hỗ trợ (trọng lực)",
+  "instructions": "Ngồi, đặt cẳng tay trên bàn. Dùng tay kia nhẹ nhàng hỗ trợ gập khuỷu tay về phía vai. Giữ trong phạm vi cho phép của bác sĩ.",
+  "audioCues": [
+    "Tay kia hỗ trợ nhẹ",
+    "Từ từ gập",
+    "Không vượt phạm vi",
+    "Từ từ trở về"
+  ]
+}

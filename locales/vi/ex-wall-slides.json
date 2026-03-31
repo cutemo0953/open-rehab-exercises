@@ -1,0 +1,11 @@
+{
+  "id": "ex-wall-slides",
+  "name": "Trượt tường",
+  "instructions": "Đứng đối diện tường, đặt chân lên tường, từ từ gập gối cho chân trượt xuống.",
+  "audioCues": [
+    "Đặt chân lên tường",
+    "Từ từ gập gối",
+    "Đến mức tối đa",
+    "Duỗi thẳng"
+  ]
+}

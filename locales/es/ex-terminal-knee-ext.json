@@ -1,0 +1,11 @@
+{
+  "id": "ex-terminal-knee-ext",
+  "name": "Extensión terminal de rodilla",
+  "instructions": "Boca arriba, coloque un rollo de toalla bajo la rodilla, contraiga el cuádriceps para extender completamente la rodilla presionando la toalla, mantenga 5s, relaje",
+  "audioCues": [
+    "Contraiga cuádriceps",
+    "Extienda rodilla",
+    "Mantenga",
+    "Relaje"
+  ]
+}

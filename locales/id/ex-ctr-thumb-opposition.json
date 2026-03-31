@@ -1,0 +1,12 @@
+{
+  "id": "ex-ctr-thumb-opposition",
+  "name": "Oposisi ibu jari",
+  "instructions": "Sentuh ujung ibu jari ke setiap ujung jari secara berurutan: telunjuk → tengah → manis → kelingking. Tahan setiap sentuhan 3 detik. Gerakan lembut, jangan mencubit kuat. Mengaktifkan otot tenar yang dipersarafi saraf median.",
+  "audioCues": [
+    "Sentuh telunjuk",
+    "Sentuh jari tengah",
+    "Sentuh jari manis",
+    "Sentuh kelingking",
+    "Tahan 3 detik"
+  ]
+}

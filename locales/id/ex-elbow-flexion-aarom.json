@@ -1,0 +1,11 @@
+{
+  "id": "ex-elbow-flexion-aarom",
+  "name": "Fleksi siku AAROM (dibantu gravitasi)",
+  "instructions": "Duduk dengan lengan bawah di meja. Gunakan tangan lain untuk membantu menekuk siku ke arah bahu secara perlahan. Tetap dalam ROM yang diizinkan dokter bedah.",
+  "audioCues": [
+    "Bantu dengan tangan lain",
+    "Tekuk perlahan",
+    "Jangan melewati batas",
+    "Kembali perlahan"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "ex-mini-squats-60",
+  "name": "Squat mini (0-60 độ)",
+  "instructions": "Đứng hai chân rộng bằng vai, từ từ ngồi xuống gập gối khoảng 60 độ, giữ 3 giây, đứng lên. Không vượt quá 60 độ.",
+  "audioCues": [
+    "Từ từ ngồi xuống",
+    "Không quá 60 độ",
+    "Giữ 3 giây",
+    "Đứng lên"
+  ]
+}

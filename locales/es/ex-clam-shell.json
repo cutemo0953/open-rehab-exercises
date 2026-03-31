@@ -1,0 +1,10 @@
+{
+  "id": "ex-clam-shell",
+  "name": "Almeja",
+  "instructions": "Acostado de lado, rodillas flexionadas 45°, pies juntos, abra la rodilla superior como almeja sin rotar la pelvis, cierre lentamente",
+  "audioCues": [
+    "Abra",
+    "Pelvis estable",
+    "Cierre lento"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "ex-gait-training",
+  "name": "Entrenamiento de marcha",
+  "instructions": "Camine con andador o bastón, primero apoye el talón, mantenga la estabilidad al cargar peso en el lado operado. Fase 1: andador, Fase 2: transición a bastón.",
+  "audioCues": [
+    "Andador adelante",
+    "Talón primero",
+    "Cargue peso lento",
+    "Mantenga estable"
+  ]
+}

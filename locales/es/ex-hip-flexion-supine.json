@@ -1,0 +1,9 @@
+{
+  "id": "ex-hip-flexion-supine",
+  "name": "Flexión de cadera — Supino",
+  "instructions": "Acuéstese boca arriba, deslice el talón hacia el glúteo flexionando la cadera sin dolor, regrese lentamente",
+  "audioCues": [
+    "Flexione lento",
+    "Regrese al inicio"
+  ]
+}

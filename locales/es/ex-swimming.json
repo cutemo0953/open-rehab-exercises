@@ -1,0 +1,10 @@
+{
+  "id": "ex-swimming",
+  "name": "Natación / Caminata en piscina",
+  "instructions": "Después de que la herida sane completamente (~3-4 semanas post-op), camine en la piscina o nade. La flotación reduce la carga articular.",
+  "audioCues": [
+    "Herida ya sanó",
+    "Camine en el agua",
+    "Aproveche la flotación"
+  ]
+}

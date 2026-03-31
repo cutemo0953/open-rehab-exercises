@@ -1,0 +1,12 @@
+{
+  "id": "ex-kegel-quick",
+  "name": "Ejercicio de Kegel — Contracción rápida",
+  "instructions": "Contraiga rápidamente los músculos del piso pélvico y suelte inmediatamente. Esto entrena las fibras de contracción rápida para prevenir escapes al toser o estornudar.",
+  "audioCues": [
+    "Contraiga rápido",
+    "Suelte inmediato",
+    "Apriete, suelte",
+    "Siga respirando",
+    "Ritmo rápido"
+  ]
+}

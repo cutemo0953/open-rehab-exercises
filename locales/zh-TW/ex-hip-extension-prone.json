@@ -1,0 +1,10 @@
+{
+  "id": "ex-hip-extension-prone",
+  "name": "俯臥髖伸展",
+  "instructions": "俯臥，膝蓋伸直，收緊臀肌將患側腿向上抬起約15度，維持後緩慢放下",
+  "audioCues": [
+    "收緊臀部",
+    "抬起",
+    "放下"
+  ]
+}

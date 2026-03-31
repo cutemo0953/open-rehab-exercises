@@ -1,0 +1,10 @@
+{
+  "id": "ex-towel-stretch",
+  "name": "Kéo giãn bằng khăn — Duỗi gối",
+  "instructions": "Ngồi, quấn khăn quanh lòng bàn chân, kéo khăn đồng thời duỗi thẳng gối hết mức, giữ 30 giây",
+  "audioCues": [
+    "Kéo khăn",
+    "Duỗi thẳng gối",
+    "Giữ"
+  ]
+}

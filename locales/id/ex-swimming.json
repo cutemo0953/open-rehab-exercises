@@ -1,0 +1,10 @@
+{
+  "id": "ex-swimming",
+  "name": "Berenang / Jalan di kolam",
+  "instructions": "Setelah luka sembuh total (~3-4 minggu pasca operasi), berjalan di kolam atau berenang. Daya apung mengurangi beban sendi.",
+  "audioCues": [
+    "Luka sudah sembuh",
+    "Jalan pelan di air",
+    "Manfaatkan daya apung"
+  ]
+}

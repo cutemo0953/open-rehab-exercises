@@ -1,0 +1,10 @@
+{
+  "id": "ex-walking-program",
+  "name": "Chương trình đi bộ (tăng dần)",
+  "instructions": "Đi bộ trên mặt phẳng, tăng thêm 5 phút mỗi tuần. Mục tiêu: từ 10 phút tăng lên 30 phút. Chú ý dáng đi ổn định.",
+  "audioCues": [
+    "Giữ nhịp đều",
+    "Gót chạm trước",
+    "Đánh tay tự nhiên"
+  ]
+}

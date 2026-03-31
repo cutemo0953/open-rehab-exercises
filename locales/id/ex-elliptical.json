@@ -1,0 +1,10 @@
+{
+  "id": "ex-elliptical",
+  "name": "Mesin eliptikal",
+  "instructions": "Resistansi rendah pada mesin eliptikal, jaga kecepatan stabil. Lebih rendah dampak dari treadmill.",
+  "audioCues": [
+    "Kecepatan stabil",
+    "Resistansi rendah",
+    "Kayuh ringan"
+  ]
+}

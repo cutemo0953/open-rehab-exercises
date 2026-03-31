@@ -1,0 +1,11 @@
+{
+  "id": "ex-pelvic-tilt",
+  "name": "Basculación pélvica",
+  "instructions": "Boca arriba con rodillas flexionadas, contraiga abdominales para aplanar la espalda baja contra la cama, mantenga 5s, relaje",
+  "audioCues": [
+    "Contraiga abdomen",
+    "Aplane la espalda",
+    "Mantenga",
+    "Relaje"
+  ]
+}

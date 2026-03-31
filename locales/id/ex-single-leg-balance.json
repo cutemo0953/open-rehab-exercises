@@ -1,0 +1,11 @@
+{
+  "id": "ex-single-leg-balance",
+  "name": "Keseimbangan satu kaki",
+  "instructions": "Pegang kursi, perlahan angkat kaki sehat, seimbang di kaki operasi selama 30 detik. Kurangi pegangan bertahap.",
+  "audioCues": [
+    "Pegang kursi",
+    "Angkat kaki sehat",
+    "Jaga keseimbangan",
+    "Tahan 30 detik"
+  ]
+}

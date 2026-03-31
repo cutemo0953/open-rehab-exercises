@@ -1,0 +1,13 @@
+{
+  "id": "ex-ctr-finger-tendon-glide",
+  "name": "Deslizamiento de tendones de dedos (5 posiciones)",
+  "instructions": "Realice 5 posiciones de la mano: extendida → gancho → puño completo → mesa → puño recto. Mantenga cada una 5 segundos, transicione lentamente. Promueve el deslizamiento del tendón a través del túnel carpiano para prevenir adherencias.",
+  "audioCues": [
+    "Dedos rectos",
+    "Puño gancho",
+    "Puño completo",
+    "Mesa",
+    "Puño recto",
+    "Mantenga 5 segundos"
+  ]
+}

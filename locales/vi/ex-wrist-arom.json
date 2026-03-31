@@ -1,0 +1,11 @@
+{
+  "id": "ex-wrist-arom",
+  "name": "Vận động cổ tay chủ động",
+  "instructions": "Đặt cẳng tay trên bàn, bàn tay thò ra ngoài, từ từ gập/duỗi cổ tay, nghiêng trụ/quay và xoay sấp/ngửa",
+  "audioCues": [
+    "Gập",
+    "Duỗi",
+    "Nghiêng",
+    "Xoay"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "ex-lateral-step-ups",
+  "name": "Bước lên bậc ngang",
+  "instructions": "Đứng bên cạnh bậc, chân phẫu thuật bước lên ngang, đứng vững, bước xuống. Tập ổn định bên.",
+  "audioCues": [
+    "Bước lên ngang",
+    "Đứng vững",
+    "Bước xuống"
+  ]
+}

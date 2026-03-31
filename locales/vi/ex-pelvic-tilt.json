@@ -1,0 +1,11 @@
+{
+  "id": "ex-pelvic-tilt",
+  "name": "Nghiêng xương chậu",
+  "instructions": "Nằm ngửa gập gối, siết cơ bụng ép lưng dưới sát giường (xóa đường cong thắt lưng), giữ 5 giây, thả lỏng",
+  "audioCues": [
+    "Siết cơ bụng",
+    "Ép lưng sát giường",
+    "Giữ",
+    "Thả lỏng"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "ex-ankle-dorsiflexion",
+  "name": "Estiramiento de dorsiflexión de tobillo",
+  "instructions": "Sentado, pase una toalla alrededor del antepié, jale la toalla para dorsiflexionar el tobillo, sienta el estiramiento de la pantorrilla, mantenga 30s",
+  "audioCues": [
+    "Jale la toalla",
+    "Flexione el pie",
+    "Mantenga estiramiento"
+  ]
+}

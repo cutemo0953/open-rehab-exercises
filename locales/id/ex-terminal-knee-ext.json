@@ -1,0 +1,11 @@
+{
+  "id": "ex-terminal-knee-ext",
+  "name": "Ekstensi lutut terminal",
+  "instructions": "Telentang, letakkan gulungan handuk di bawah lutut, kencangkan otot paha depan untuk meluruskan lutut sepenuhnya menekan handuk, tahan 5 detik, rileks",
+  "audioCues": [
+    "Kencangkan paha depan",
+    "Luruskan lutut",
+    "Tahan",
+    "Rileks"
+  ]
+}

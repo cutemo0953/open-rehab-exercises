@@ -1,0 +1,11 @@
+{
+  "id": "ex-single-leg-squat",
+  "name": "Squat một chân (một phần)",
+  "instructions": "Đứng bằng chân phẫu thuật, nhấc chân lành lên, từ từ ngồi xuống khoảng 30-45 độ rồi đứng lên. Vịn ghế nếu cần.",
+  "audioCues": [
+    "Đứng một chân",
+    "Từ từ ngồi xuống",
+    "Không cần quá sâu",
+    "Đứng lên"
+  ]
+}

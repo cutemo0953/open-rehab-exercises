@@ -1,0 +1,11 @@
+{
+  "id": "ex-slr-abduction",
+  "name": "Elevación recta — Abducción",
+  "instructions": "Acostado de lado, mantenga la rodilla recta, levante la pierna superior ~30cm hacia afuera, mantenga 3s, baje.",
+  "audioCues": [
+    "Acuéstese de lado",
+    "Levante la pierna",
+    "Mantenga 3 segundos",
+    "Baje"
+  ]
+}

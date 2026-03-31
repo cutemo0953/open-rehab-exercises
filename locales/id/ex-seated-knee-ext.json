@@ -1,0 +1,11 @@
+{
+  "id": "ex-seated-knee-ext",
+  "name": "Ekstensi lutut duduk",
+  "instructions": "Duduk di kursi, perlahan angkat tungkai bawah untuk meluruskan lutut, tahan 3 detik, turunkan.",
+  "audioCues": [
+    "Angkat tungkai bawah",
+    "Luruskan lutut",
+    "Tahan 3 detik",
+    "Turunkan perlahan"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "ex-prone-knee-flex",
+  "name": "Fleksi lutut tengkurap (gravitasi)",
+  "instructions": "Berbaring tengkurap, biarkan tungkai bawah yang dioperasi menggantung dari tepi tempat tidur, gravitasi membantu fleksi lutut.",
+  "audioCues": [
+    "Tengkurap",
+    "Rilekskan tungkai",
+    "Biarkan gravitasi bantu",
+    "Tambah sudut perlahan"
+  ]
+}

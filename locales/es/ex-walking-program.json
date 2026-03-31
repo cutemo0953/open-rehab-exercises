@@ -1,0 +1,10 @@
+{
+  "id": "ex-walking-program",
+  "name": "Programa de caminata (progresivo)",
+  "instructions": "Camine en terreno plano, agregue 5 minutos cada semana. Meta: progresar de 10 a 30 minutos. Enfóquese en estabilidad de la marcha.",
+  "audioCues": [
+    "Ritmo constante",
+    "Talón primero",
+    "Balanceo natural"
+  ]
+}

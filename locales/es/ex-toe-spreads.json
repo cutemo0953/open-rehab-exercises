@@ -1,0 +1,11 @@
+{
+  "id": "ex-toe-spreads",
+  "name": "Separar dedos del pie (abducción)",
+  "instructions": "Siéntese con el pie plano. Separe los 5 dedos del pie lo más posible. Mantenga 3 segundos, suelte. Haga lo mejor posible.",
+  "audioCues": [
+    "Separe los dedos",
+    "Lo más posible",
+    "Mantenga 3 segundos",
+    "Suelte"
+  ]
+}

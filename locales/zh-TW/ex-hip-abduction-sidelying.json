@@ -1,0 +1,10 @@
+{
+  "id": "ex-hip-abduction-sidelying",
+  "name": "側躺髖外展",
+  "instructions": "側躺，患側在上，保持身體一直線，緩慢將上方腿向天花板方向抬起，維持2秒後緩慢放下",
+  "audioCues": [
+    "抬起",
+    "維持",
+    "慢慢放下"
+  ]
+}

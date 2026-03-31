@@ -1,0 +1,11 @@
+{
+  "id": "ex-squats-progressive",
+  "name": "Sentadillas (profundidad progresiva)",
+  "instructions": "Pies al ancho de hombros, baje lentamente, progrese la profundidad de 60 a 90 grados. Las rodillas no sobrepasan los dedos del pie.",
+  "audioCues": [
+    "Baje lentamente",
+    "Rodillas detrás de dedos",
+    "Mantenga 3 segundos",
+    "Levántese"
+  ]
+}

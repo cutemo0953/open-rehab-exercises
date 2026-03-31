@@ -1,0 +1,11 @@
+{
+  "id": "ex-slr-flexion",
+  "name": "Angkat kaki lurus — Fleksi",
+  "instructions": "Berbaring, kencangkan paha, jaga lutut tetap lurus, angkat kaki ~30cm dari tempat tidur, tahan 3 detik, turunkan.",
+  "audioCues": [
+    "Lutut tetap lurus",
+    "Angkat kaki",
+    "Tahan 3 detik",
+    "Turunkan perlahan"
+  ]
+}

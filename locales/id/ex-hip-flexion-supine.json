@@ -1,0 +1,9 @@
+{
+  "id": "ex-hip-flexion-supine",
+  "name": "Fleksi pinggul — Telentang",
+  "instructions": "Berbaring telentang, geser tumit ke arah bokong untuk menekuk pinggul tanpa nyeri, kembali perlahan",
+  "audioCues": [
+    "Tekuk perlahan",
+    "Kembali ke awal"
+  ]
+}

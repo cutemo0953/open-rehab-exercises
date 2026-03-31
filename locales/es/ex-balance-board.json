@@ -1,0 +1,10 @@
+{
+  "id": "ex-balance-board",
+  "name": "Tabla de equilibrio / BOSU",
+  "instructions": "De pie sobre la tabla de equilibrio o BOSU, mantenga el equilibrio 30s. Tenga una silla cerca por seguridad.",
+  "audioCues": [
+    "Suba",
+    "Mantenga equilibrio",
+    "Mantenga 30 segundos"
+  ]
+}

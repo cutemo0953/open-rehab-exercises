@@ -1,0 +1,11 @@
+{
+  "id": "ex-step-downs",
+  "name": "Descenso de escalón (control de cuádriceps)",
+  "instructions": "De pie en el escalón, baje lentamente controlando con la pierna operada, el pie sano toca el piso y regresa. Enfoque en control excéntrico del cuádriceps.",
+  "audioCues": [
+    "Estable en el escalón",
+    "Baje lentamente",
+    "Pie sano toca suave",
+    "Regrese"
+  ]
+}

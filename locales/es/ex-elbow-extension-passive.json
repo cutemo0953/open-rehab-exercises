@@ -1,0 +1,11 @@
+{
+  "id": "ex-elbow-extension-passive",
+  "name": "Extensión de codo — Pasiva/Gravedad",
+  "instructions": "Acuéstese o siéntese, deje colgar el brazo naturalmente o apóyelo en la mesa. Use la gravedad u otra mano para asistir suavemente la extensión del codo. Nota: evite extensión activa forzada después de reparación de olécranon.",
+  "audioCues": [
+    "Relaje el brazo",
+    "Gravedad lo estira",
+    "Mantenga 10 segundos",
+    "No fuerce"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "ex-clam-shell",
+  "name": "Bài tập vỏ sò",
+  "instructions": "Nằm nghiêng, hai đầu gối gập 45°, hai bàn chân chạm nhau, mở đầu gối trên ra như vỏ sò mà không xoay xương chậu, từ từ khép lại",
+  "audioCues": [
+    "Mở ra",
+    "Giữ chậu ổn định",
+    "Từ từ khép lại"
+  ]
+}

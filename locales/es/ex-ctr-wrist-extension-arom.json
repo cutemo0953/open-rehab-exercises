@@ -1,0 +1,11 @@
+{
+  "id": "ex-ctr-wrist-extension-arom",
+  "name": "ROM activo de extensión de muñeca (suave, sin flexión)",
+  "instructions": "Apoye el antebrazo en la mesa, mano colgando del borde. Extienda suavemente la muñeca hacia arriba (dorsiflexión), mantenga 5s, regrese a posición neutra. NO flexione la muñeca en esta fase.",
+  "audioCues": [
+    "Muñeca arriba",
+    "Mantenga 5 segundos",
+    "Regrese a neutro",
+    "No flexione"
+  ]
+}

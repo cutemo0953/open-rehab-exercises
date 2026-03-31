@@ -1,0 +1,11 @@
+{
+  "id": "ex-gait-training",
+  "name": "Latihan jalan",
+  "instructions": "Berjalan dengan walker atau tongkat, tumit menyentuh lantai lebih dulu, jaga stabilitas saat berat badan di sisi operasi. Fase 1: walker, Fase 2: beralih ke tongkat.",
+  "audioCues": [
+    "Walker di depan",
+    "Tumit duluan",
+    "Pindah berat perlahan",
+    "Jaga stabil"
+  ]
+}

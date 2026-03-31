@@ -1,0 +1,9 @@
+{
+  "id": "ex-ankle-circles",
+  "name": "Xoay vòng cổ chân",
+  "instructions": "Ngồi hoặc nằm ngửa, nâng chân phẫu thuật, từ từ xoay cổ chân theo chiều kim đồng hồ 10 lần, rồi ngược chiều 10 lần",
+  "audioCues": [
+    "Xoay thuận chiều",
+    "Xoay ngược chiều"
+  ]
+}

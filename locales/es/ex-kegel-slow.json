@@ -1,0 +1,12 @@
+{
+  "id": "ex-kegel-slow",
+  "name": "Ejercicio de Kegel — Contracción lenta",
+  "instructions": "Contraiga los músculos del piso pélvico como si detuviera la orina o contuviera gas. No mueva el abdomen, muslos ni glúteos. Mantenga la contracción, luego relaje. Aumente gradualmente el tiempo de contracción.",
+  "audioCues": [
+    "Contraiga piso pélvico",
+    "Como detener la orina",
+    "Siga respirando",
+    "Mantenga",
+    "Suelte lento"
+  ]
+}

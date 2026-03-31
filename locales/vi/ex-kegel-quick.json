@@ -1,0 +1,12 @@
+{
+  "id": "ex-kegel-quick",
+  "name": "Bài tập Kegel — Co nhanh",
+  "instructions": "Co nhanh cơ sàn chậu rồi thả ngay. Tập sợi cơ co nhanh để phòng rò rỉ khi ho hoặc hắt hơi.",
+  "audioCues": [
+    "Co nhanh",
+    "Thả ngay",
+    "Co, thả",
+    "Tiếp tục thở",
+    "Nhịp nhanh"
+  ]
+}

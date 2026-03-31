@@ -1,0 +1,12 @@
+{
+  "id": "ex-short-foot",
+  "name": "Ejercicio de pie corto (activación del arco)",
+  "instructions": "Siéntese con el pie plano. Sin flexionar los dedos, use los músculos intrínsecos para elevar el arco (acortar el pie). Mantenga 5 segundos, suelte. Este es el ejercicio más importante para los músculos intrínsecos del pie.",
+  "audioCues": [
+    "No flexione dedos",
+    "Eleve el arco",
+    "Acorte el pie",
+    "Mantenga 5 segundos",
+    "Suelte"
+  ]
+}

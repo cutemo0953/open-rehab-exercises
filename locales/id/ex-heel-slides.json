@@ -1,0 +1,11 @@
+{
+  "id": "ex-heel-slides",
+  "name": "Geser tumit",
+  "instructions": "Berbaring, geser tumit di sepanjang tempat tidur, perlahan tekuk lutut ke maksimal, lalu luruskan.",
+  "audioCues": [
+    "Geser tumit",
+    "Tekuk lutut perlahan",
+    "Sampai maksimal",
+    "Luruskan perlahan"
+  ]
+}

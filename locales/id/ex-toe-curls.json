@@ -1,0 +1,10 @@
+{
+  "id": "ex-toe-curls",
+  "name": "Tekukan jari kaki",
+  "instructions": "Duduk dengan kaki rata di lantai. Tekuk jari kaki untuk mencengkeram lantai seperti mengambil handuk. Tahan 3 detik, lepaskan.",
+  "audioCues": [
+    "Cengkeram dengan jari",
+    "Tahan 3 detik",
+    "Lepaskan"
+  ]
+}

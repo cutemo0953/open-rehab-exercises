@@ -1,0 +1,11 @@
+{
+  "id": "ex-wall-slides",
+  "name": "Deslizamiento en pared",
+  "instructions": "De pie frente a la pared, pie en la pared, flexione lentamente la rodilla dejando que el pie se deslice hacia abajo.",
+  "audioCues": [
+    "Pie en la pared",
+    "Flexione lento",
+    "Al máximo",
+    "Extienda"
+  ]
+}

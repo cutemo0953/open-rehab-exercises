@@ -1,0 +1,10 @@
+{
+  "id": "ex-towel-stretch",
+  "name": "Estiramiento con toalla — Extensión de rodilla",
+  "instructions": "Sentado, pase una toalla alrededor del pie, jale la toalla mientras extiende la rodilla al máximo, mantenga 30s",
+  "audioCues": [
+    "Jale la toalla",
+    "Extienda rodilla",
+    "Mantenga"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "ex-grip-strengthening",
+  "name": "Penguatan genggaman",
+  "instructions": "Remas bola lembut atau handuk dengan kuat, tahan 5 detik, lepaskan, ulangi",
+  "audioCues": [
+    "Remas",
+    "Tahan",
+    "Lepaskan"
+  ]
+}

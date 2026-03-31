@@ -1,0 +1,12 @@
+{
+  "id": "ex-saq",
+  "name": "Cuádriceps de arco corto (SAQ)",
+  "instructions": "Acuéstese con un rollo de toalla bajo la rodilla, levante la pierna inferior para extender la rodilla, mantenga 3s, baje.",
+  "audioCues": [
+    "Toalla bajo rodilla",
+    "Levante pierna",
+    "Extienda rodilla",
+    "Mantenga 3 segundos",
+    "Baje"
+  ]
+}

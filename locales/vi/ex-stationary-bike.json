@@ -1,0 +1,10 @@
+{
+  "id": "ex-stationary-bike",
+  "name": "Xe đạp tại chỗ",
+  "instructions": "Điều chỉnh yên cao, đạp nhẹ lực cản thấp, tầm vận động gối cần >100° để đạp trọn vòng.",
+  "audioCues": [
+    "Chỉnh yên xe",
+    "Đạp nhẹ nhàng",
+    "Giữ tốc độ đều"
+  ]
+}

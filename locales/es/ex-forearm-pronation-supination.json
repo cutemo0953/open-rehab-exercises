@@ -1,0 +1,11 @@
+{
+  "id": "ex-forearm-pronation-supination",
+  "name": "Pronación/supinación del antebrazo",
+  "instructions": "Flexione el codo 90° pegado al costado. Gire lentamente el antebrazo de palma arriba a palma abajo y regrese. Manténgase sin dolor.",
+  "audioCues": [
+    "Palma arriba",
+    "Gire lento abajo",
+    "Regrese",
+    "Sin dolor"
+  ]
+}

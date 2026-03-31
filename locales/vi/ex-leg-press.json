@@ -1,0 +1,10 @@
+{
+  "id": "ex-leg-press",
+  "name": "Đạp chân máy (tăng dần)",
+  "instructions": "Ngồi trên máy đạp chân, hai bàn chân đặt trên bàn đạp, từ từ đẩy ra rồi thu về. Bắt đầu nhẹ, tăng dần.",
+  "audioCues": [
+    "Đặt chân lên bàn đạp",
+    "Từ từ đẩy ra",
+    "Từ từ thu về"
+  ]
+}

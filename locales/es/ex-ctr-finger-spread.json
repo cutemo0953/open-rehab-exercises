@@ -1,0 +1,10 @@
+{
+  "id": "ex-ctr-finger-spread",
+  "name": "Abducción/aducción de dedos",
+  "instructions": "Palma hacia abajo, separe los dedos al máximo (abducción), mantenga 3s, luego junte (aducción). Entrena los músculos intrínsecos de la mano, mantiene la destreza de los dedos.",
+  "audioCues": [
+    "Separe los dedos",
+    "Mantenga 3 segundos",
+    "Junte"
+  ]
+}

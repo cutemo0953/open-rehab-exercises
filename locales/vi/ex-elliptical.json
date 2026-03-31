@@ -1,0 +1,10 @@
+{
+  "id": "ex-elliptical",
+  "name": "Máy tập elip",
+  "instructions": "Đạp máy elip lực cản thấp, giữ tốc độ đều. Ít chấn động hơn máy chạy bộ.",
+  "audioCues": [
+    "Giữ tốc độ đều",
+    "Lực cản thấp",
+    "Đạp nhẹ nhàng"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "ex-stationary-bike",
+  "name": "Sepeda statis",
+  "instructions": "Atur sadel tinggi, resistansi rendah, ROM >100° diperlukan untuk putaran penuh.",
+  "audioCues": [
+    "Atur tinggi sadel",
+    "Kayuh pelan",
+    "Jaga kecepatan stabil"
+  ]
+}

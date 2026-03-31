@@ -1,0 +1,14 @@
+{
+  "id": "ex-ctr-median-nerve-glide",
+  "name": "Trượt thần kinh giữa (6 tư thế)",
+  "instructions": "Thực hiện lần lượt 6 tư thế: nắm tay → duỗi ngón cổ tay trung tính → duỗi ngón+cổ tay → thêm duỗi ngón cái → ngửa cẳng tay → tay kia nhẹ nhàng kéo ngón cái. Giữ mỗi tư thế 5 giây. Dừng nếu đau hoặc tê tăng.",
+  "audioCues": [
+    "Nắm tay",
+    "Duỗi ngón",
+    "Ngửa cổ tay",
+    "Duỗi ngón cái",
+    "Ngửa cẳng tay",
+    "Kéo nhẹ ngón cái",
+    "Giữ 5 giây"
+  ]
+}

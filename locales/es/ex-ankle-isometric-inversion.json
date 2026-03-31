@@ -1,0 +1,12 @@
+{
+  "id": "ex-ankle-isometric-inversion",
+  "name": "Inversión isométrica de tobillo",
+  "instructions": "Siéntese y presione el lado interno del pie contra un objeto fijo (pared/pata de mesa). Empuje hacia adentro sin moverse. Mantenga 5 segundos. Es isométrico — sin movimiento articular.",
+  "audioCues": [
+    "Pie contra la pared",
+    "Empuje adentro suave",
+    "No mueva",
+    "Mantenga 5 segundos",
+    "Suelte"
+  ]
+}

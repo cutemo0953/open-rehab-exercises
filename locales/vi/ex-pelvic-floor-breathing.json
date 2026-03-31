@@ -1,0 +1,12 @@
+{
+  "id": "ex-pelvic-floor-breathing",
+  "name": "Thở phối hợp sàn chậu",
+  "instructions": "Nằm hoặc ngồi. Hít vào thả lỏng sàn chậu, cảm nhận sàn chậu giãn nhẹ xuống dưới. Thở ra nhẹ nhàng co sàn chậu. Phối hợp hơi thở-sàn chậu là nền tảng tập đúng.",
+  "audioCues": [
+    "Hít vào, thả sàn chậu",
+    "Thở ra, nhẹ nhàng co",
+    "Cảm nhận theo hơi thở",
+    "Không gắng sức",
+    "Thở tự nhiên"
+  ]
+}

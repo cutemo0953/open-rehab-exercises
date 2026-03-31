@@ -1,0 +1,11 @@
+{
+  "id": "ex-wrist-arom",
+  "name": "ROM activo de muñeca",
+  "instructions": "Antebrazo en la mesa, mano al borde, flexione/extienda muñeca lentamente, desviación cubital/radial, pronación/supinación",
+  "audioCues": [
+    "Flexione",
+    "Extienda",
+    "Desvíe",
+    "Rote"
+  ]
+}

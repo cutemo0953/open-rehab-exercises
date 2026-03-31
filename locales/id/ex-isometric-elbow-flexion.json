@@ -1,0 +1,12 @@
+{
+  "id": "ex-isometric-elbow-flexion",
+  "name": "Fleksi siku isometrik (lembut)",
+  "instructions": "Tekuk siku 90°, letakkan tangan lain di atas lengan bawah. Dorong perlahan ke atas (~30% tenaga) tanpa benar-benar bergerak. Tahan 5 detik, lepaskan.",
+  "audioCues": [
+    "Dorong pelan ke atas",
+    "Jangan bergerak",
+    "Sekitar 30% tenaga",
+    "Tahan 5 detik",
+    "Lepaskan"
+  ]
+}

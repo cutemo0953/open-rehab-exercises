@@ -1,0 +1,12 @@
+{
+  "id": "ex-short-foot",
+  "name": "Bài tập bàn chân ngắn (kích hoạt vòm)",
+  "instructions": "Ngồi, bàn chân đặt phẳng. Không cuộn ngón chân, dùng cơ nội tại nâng vòm bàn chân lên (như rút ngắn bàn chân). Giữ 5 giây, thả ra. Đây là bài tập cơ nội tại bàn chân quan trọng nhất.",
+  "audioCues": [
+    "Không cuộn ngón",
+    "Nâng vòm chân lên",
+    "Rút ngắn bàn chân",
+    "Giữ 5 giây",
+    "Thả ra"
+  ]
+}

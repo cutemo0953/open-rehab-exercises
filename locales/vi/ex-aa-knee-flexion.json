@@ -1,0 +1,11 @@
+{
+  "id": "ex-aa-knee-flexion",
+  "name": "Gập gối có hỗ trợ",
+  "instructions": "Ngồi trên ghế, dùng chân lành đẩy chân phẫu thuật về phía sau để tăng góc gập gối.",
+  "audioCues": [
+    "Ngồi xuống",
+    "Chân lành đẩy hỗ trợ",
+    "Tăng góc từ từ",
+    "Căng nhưng không đau"
+  ]
+}

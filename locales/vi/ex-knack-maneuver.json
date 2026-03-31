@@ -1,0 +1,11 @@
+{
+  "id": "ex-knack-maneuver",
+  "name": "Kỹ thuật co trước (The Knack)",
+  "instructions": "Trước khi ho, hắt hơi, nâng vật nặng, hoặc cười, hãy co nhanh sàn chậu trước. Duy trì co cho đến khi hết áp lực. Đây là kỹ thuật thực hành quan trọng nhất để phòng tiểu không tự chủ do gắng sức.",
+  "audioCues": [
+    "Co trước khi ho",
+    "Giữ co",
+    "Thả sau khi ho",
+    "Làm mỗi lần"
+  ]
+}

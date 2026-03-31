@@ -1,0 +1,10 @@
+{
+  "id": "ex-leg-press",
+  "name": "Leg press (progresif)",
+  "instructions": "Duduk di mesin leg press, kaki di platform, dorong perlahan lalu kembali. Mulai ringan, tingkatkan bertahap.",
+  "audioCues": [
+    "Kaki di platform",
+    "Dorong perlahan",
+    "Kembali perlahan"
+  ]
+}

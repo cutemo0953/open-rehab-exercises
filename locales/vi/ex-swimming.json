@@ -1,0 +1,10 @@
+{
+  "id": "ex-swimming",
+  "name": "Bơi / Đi bộ dưới nước",
+  "instructions": "Sau khi vết thương lành hoàn toàn (khoảng 3-4 tuần sau mổ), đi bộ trong hồ bơi hoặc bơi. Lực nổi giảm tải cho khớp.",
+  "audioCues": [
+    "Vết thương đã lành",
+    "Đi chậm dưới nước",
+    "Tận dụng lực nổi"
+  ]
+}

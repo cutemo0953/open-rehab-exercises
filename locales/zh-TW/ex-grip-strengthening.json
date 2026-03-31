@@ -1,0 +1,10 @@
+{
+  "id": "ex-grip-strengthening",
+  "name": "握力訓練",
+  "instructions": "手握軟球或毛巾，用力握緊維持5秒後放鬆，重複",
+  "audioCues": [
+    "握緊",
+    "維持",
+    "放鬆"
+  ]
+}

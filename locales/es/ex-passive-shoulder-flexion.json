@@ -1,0 +1,10 @@
+{
+  "id": "ex-passive-shoulder-flexion",
+  "name": "Flexión pasiva de hombro",
+  "instructions": "Boca arriba, use la mano sana para tomar la muñeca afectada, asista el brazo sobre la cabeza sin dolor",
+  "audioCues": [
+    "Asista con otra mano",
+    "Levante lento",
+    "Sin dolor"
+  ]
+}

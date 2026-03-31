@@ -1,0 +1,10 @@
+{
+  "id": "ex-leg-press",
+  "name": "Prensa de piernas (progresiva)",
+  "instructions": "Siéntese en la prensa de piernas, pies en la plataforma, empuje lentamente y regrese. Comience ligero, aumente gradualmente.",
+  "audioCues": [
+    "Pies en plataforma",
+    "Empuje lento",
+    "Regrese lento"
+  ]
+}

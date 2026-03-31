@@ -1,0 +1,10 @@
+{
+  "id": "ex-passive-shoulder-flexion",
+  "name": "被動肩屈曲",
+  "instructions": "仰臥，健側手握住患側手腕，協助患側手臂向頭頂方向舉起，在無痛範圍內緩慢移動",
+  "audioCues": [
+    "健側手協助",
+    "慢慢舉起",
+    "無痛範圍內"
+  ]
+}

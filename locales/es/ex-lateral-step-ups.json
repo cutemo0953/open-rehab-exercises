@@ -1,0 +1,10 @@
+{
+  "id": "ex-lateral-step-ups",
+  "name": "Subida lateral de escalón",
+  "instructions": "De pie al lado del escalón, el pie operado sube lateralmente, estabilícese, baje. Entrena estabilidad lateral.",
+  "audioCues": [
+    "Suba de lado",
+    "Estabilícese",
+    "Baje"
+  ]
+}

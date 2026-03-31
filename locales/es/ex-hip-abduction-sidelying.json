@@ -1,0 +1,10 @@
+{
+  "id": "ex-hip-abduction-sidelying",
+  "name": "Abducción de cadera — Lateral",
+  "instructions": "Acuéstese sobre el lado sano, levante lentamente la pierna superior hacia el techo, mantenga 2s, baje lentamente",
+  "audioCues": [
+    "Levante",
+    "Mantenga",
+    "Baje lento"
+  ]
+}

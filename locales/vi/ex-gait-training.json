@@ -1,0 +1,11 @@
+{
+  "id": "ex-gait-training",
+  "name": "Tập đi",
+  "instructions": "Đi bằng khung tập đi hoặc gậy, gót chân chạm đất trước, giữ ổn định khi dồn trọng lượng lên chân phẫu thuật. Giai đoạn 1: khung tập đi, giai đoạn 2: chuyển sang gậy.",
+  "audioCues": [
+    "Đặt khung phía trước",
+    "Gót chạm đất trước",
+    "Dồn trọng lượng từ từ",
+    "Giữ ổn định"
+  ]
+}

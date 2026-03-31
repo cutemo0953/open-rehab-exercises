@@ -1,0 +1,10 @@
+{
+  "id": "ex-gluteal-sets",
+  "name": "Contracciones de glúteos",
+  "instructions": "Acuéstese, apriete los músculos del glúteo, mantenga 5 segundos, suelte.",
+  "audioCues": [
+    "Apriete glúteos",
+    "Mantenga 5 segundos",
+    "Suelte"
+  ]
+}

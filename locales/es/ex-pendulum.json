@@ -1,0 +1,11 @@
+{
+  "id": "ex-pendulum",
+  "name": "Ejercicio de péndulo",
+  "instructions": "De pie, apóyese en la mesa con el brazo sano, deje colgar el brazo afectado y balancee adelante-atrás, lado a lado y en círculos con el impulso del cuerpo",
+  "audioCues": [
+    "Relaje el brazo",
+    "Adelante-atrás",
+    "Lado a lado",
+    "Círculos"
+  ]
+}

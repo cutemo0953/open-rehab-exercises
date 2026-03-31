@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/open-rehab-exercises/schema/locale.schema.json",
+  "title": "Exercise Locale",
+  "description": "Localized text for a rehabilitation exercise.",
+  "type": "object",
+  "required": ["id", "name", "instructions", "audioCues"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^ex-[a-z0-9-]+$",
+      "description": "Exercise ID matching the core definition."
+    },
+    "name": {
+      "type": "string",
+      "description": "Localized exercise name."
+    },
+    "instructions": {
+      "type": "string",
+      "description": "Step-by-step instructions in the target locale."
+    },
+    "audioCues": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Short phrases for voice/audio coaching."
+    }
+  },
+  "additionalProperties": false
+}

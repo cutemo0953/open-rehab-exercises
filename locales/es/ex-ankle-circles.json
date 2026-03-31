@@ -1,0 +1,9 @@
+{
+  "id": "ex-ankle-circles",
+  "name": "Círculos de tobillo",
+  "instructions": "Sentado o boca arriba, levante el pie afectado, gire lentamente el tobillo en sentido horario 10 veces, luego antihorario 10 veces",
+  "audioCues": [
+    "Gire en sentido horario",
+    "Gire antihorario"
+  ]
+}

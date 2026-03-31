@@ -1,0 +1,11 @@
+{
+  "id": "ex-wrist-arom",
+  "name": "ROM aktif pergelangan tangan",
+  "instructions": "Lengan bawah di atas meja, tangan menggantung di tepi, perlahan tekuk/luruskan pergelangan, deviasi ulnar/radial, pronasi/supinasi",
+  "audioCues": [
+    "Tekuk",
+    "Luruskan",
+    "Miringkan",
+    "Putar"
+  ]
+}

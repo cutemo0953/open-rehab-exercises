@@ -1,0 +1,10 @@
+{
+  "id": "ex-grip-strengthening",
+  "name": "Tập lực nắm",
+  "instructions": "Bóp chặt bóng mềm hoặc khăn, giữ 5 giây, thả ra, lặp lại",
+  "audioCues": [
+    "Bóp chặt",
+    "Giữ",
+    "Thả ra"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "ex-ta-activation",
+  "name": "Kích hoạt cơ bụng ngang (liên kết lõi-sàn chậu)",
+  "instructions": "Nằm ngửa gập gối. Khi thở ra, nhẹ nhàng kéo rốn về phía cột sống đồng thời co sàn chậu. Không nín thở, không di chuyển cột sống thắt lưng. Tập phối hợp cơ lõi-sàn chậu.",
+  "audioCues": [
+    "Thở ra",
+    "Kéo nhẹ rốn vào",
+    "Đồng thời co sàn chậu",
+    "Tiếp tục thở",
+    "Giữ 5 giây",
+    "Thả lỏng"
+  ]
+}

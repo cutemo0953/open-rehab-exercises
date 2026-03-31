@@ -1,0 +1,12 @@
+{
+  "id": "ex-isometric-elbow-flexion",
+  "name": "Flexión isométrica de codo (suave)",
+  "instructions": "Flexione el codo 90°, coloque la otra mano sobre el antebrazo. Empuje suavemente hacia arriba (~30% esfuerzo) sin moverse realmente. Mantenga 5 segundos, suelte.",
+  "audioCues": [
+    "Empuje suave arriba",
+    "No mueva",
+    "Solo 30% fuerza",
+    "Mantenga 5 segundos",
+    "Suelte"
+  ]
+}

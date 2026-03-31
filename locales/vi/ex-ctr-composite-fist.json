@@ -1,0 +1,11 @@
+{
+  "id": "ex-ctr-composite-fist",
+  "name": "Nắm tay nhẹ (khoảng 30% lực)",
+  "instructions": "Từ từ cuộn các ngón tay nắm lại, chỉ khoảng 30% lực. Giữ 5 giây rồi từ từ mở ra. KHÔNG bóp mạnh — mục đích là trượt gân, không phải tập lực nắm.",
+  "audioCues": [
+    "Từ từ nắm tay",
+    "Khoảng 30% lực",
+    "Giữ 5 giây",
+    "Từ từ mở ra"
+  ]
+}
